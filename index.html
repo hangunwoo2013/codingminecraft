@@ -26,7 +26,7 @@ button,input{font:inherit}button{background:#25402f;color:#fff;border:1px solid 
    proxyUrl  : (권장) 관리자 키를 서버가 대신 들고 있는 중계 서버 주소. 키가 사용자에게 노출되지 않음.
    sharedKey : (간단하지만 위험) 키를 파일에 직접 넣음. 이 HTML을 받은 누구나 소스에서 키를 볼 수 있음.
    둘 다 비우면 기본 AI 없이 오프라인 설계로 동작. 사용자가 자기 키를 입력하면 항상 그 키가 우선. */
-const CONFIG={proxyUrl:'',sharedKey:'',sharedModel:'llama-3.3-70b-versatile'};
+const CONFIG={proxyUrl:'https://voxel-ai.hangunwoo2013.workers.dev/',sharedKey:'',sharedModel:'llama-3.3-70b-versatile'};
 (()=>{'use strict';
 const $=s=>document.querySelector(s),cv=$('#c'),gl=cv.getContext('webgl',{antialias:true});
 const SX=96,SZ=96,SY=40,B=new Uint8Array(SX*SY*SZ),ix=(x,y,z)=>x+SX*(z+SZ*y),clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
